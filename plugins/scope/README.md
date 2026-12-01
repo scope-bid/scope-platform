@@ -11,8 +11,8 @@ No code runs on your machine. The plugin only points Claude at Scope's hosted se
 
 ## How it works
 
-- Tell Claude what the case needs. Scope sends the request to qualified professionals and shows Claude the quotes that come back.
-- Nothing is ordered until a person at your firm approves it. When Claude asks Scope to award the work, Scope holds it and asks the firm's approver.
+- Tell Claude what the case needs. Scope prices the work from each qualified professional's published rate card and shows Claude the quotes. Getting quotes contacts no one.
+- Nothing is ordered until a person at your firm approves it. When Claude asks Scope to award the work, Scope holds it and emails the firm's approver. Nothing goes to a professional before that approval.
 - Follow each job from Claude: status, messages with the professional, proof and delivered files.
 - See what the firm has spent and export billing records as LEDES.
 
@@ -20,7 +20,7 @@ Scope is live in production with demo mode available, and it is opening to its f
 
 ## Data it sends
 
-Claude sends Scope only the tool calls it makes, with the arguments in them (for example the case, the kind of work, the place and the date). Scope does not receive the rest of the conversation. For medical records orders, the connection carries order status only, never the records. Details: https://scope.bid/privacy
+Claude sends Scope only the tool calls it makes, with the arguments in them (for example the case, the kind of work, the place and the date). Scope does not receive the rest of the conversation. For medical records orders, Claude sends the order details (whose records, which provider, which record types and dates) and gets back status and metadata, never the records or their files. Details: https://scope.bid/privacy
 
 ## Setup
 
