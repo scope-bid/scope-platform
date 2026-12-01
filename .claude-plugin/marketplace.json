@@ -14,7 +14,7 @@
   },
   "plugins": [
     {
-      "name": "scope",
+      "name": "scope-outside-work",
       "source": "./plugins/scope"
     },
     {
