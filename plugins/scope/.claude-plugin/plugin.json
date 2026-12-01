@@ -1,10 +1,10 @@
 {
   "name": "scope-outside-work",
-  "displayName": "Scope",
+  "displayName": "Scope Outside Work",
   "version": "1.0.0",
   "description": "Order the outside work a case needs from Claude. A qualified professional does it, a person at your firm approves it, and Scope keeps the proof and the cost with the case.",
   "author": {
-    "name": "Scope",
+    "name": "Scope Bid, Inc.",
     "email": "info@scope.bid",
     "url": "https://scope.bid"
   },
