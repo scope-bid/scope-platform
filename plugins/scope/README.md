@@ -11,7 +11,7 @@ No code runs on your machine. The plugin only points Claude at Scope's hosted se
 
 ## How it works
 
-- Tell Claude what the case needs. Scope prices the work from each qualified professional's published rate card and shows Claude the quotes. Getting quotes contacts no one.
+- Tell Claude what the case needs. Scope prices the work from each qualified professional's published rate card and shows Claude the quotes. Asking for quotes saves the order on the case and contacts no one.
 - Nothing is ordered until a person at your firm approves it. When Claude asks Scope to award the work, Scope holds it and emails the firm's approver. Nothing goes to a professional before that approval.
 - Follow each job from Claude: status, messages with the professional, proof and delivered files.
 - See what the firm has spent and export billing records as LEDES.
