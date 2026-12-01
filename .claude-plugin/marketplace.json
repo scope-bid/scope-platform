@@ -13,10 +13,29 @@
     "auth_discovery": "https://scope.bid/.well-known/oauth-authorization-server"
   },
   "plugins": [
-    {"name": "scope-core", "source": "./plugins/vertical-plugins/scope-core"},
-    {"name": "scope-legal", "source": "./plugins/vertical-plugins/scope-legal"},
-    {"name": "scope-claims", "source": "./plugins/vertical-plugins/scope-claims"},
-    {"name": "scope-aec", "source": "./plugins/vertical-plugins/scope-aec"},
-    {"name": "scope-dispatch-agent", "source": "./plugins/agent-plugins/scope-dispatch-agent"}
+    {
+      "name": "scope",
+      "source": "./plugins/scope"
+    },
+    {
+      "name": "scope-core",
+      "source": "./plugins/vertical-plugins/scope-core"
+    },
+    {
+      "name": "scope-legal",
+      "source": "./plugins/vertical-plugins/scope-legal"
+    },
+    {
+      "name": "scope-claims",
+      "source": "./plugins/vertical-plugins/scope-claims"
+    },
+    {
+      "name": "scope-aec",
+      "source": "./plugins/vertical-plugins/scope-aec"
+    },
+    {
+      "name": "scope-dispatch-agent",
+      "source": "./plugins/agent-plugins/scope-dispatch-agent"
+    }
   ]
 }

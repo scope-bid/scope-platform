@@ -1,0 +1,19 @@
+{
+  "name": "scope",
+  "displayName": "Scope",
+  "version": "1.0.0",
+  "description": "Order the outside work a case needs from Claude. A qualified professional does it, a person at your firm approves it, and Scope keeps the proof and the cost with the case.",
+  "author": {
+    "name": "Scope",
+    "email": "info@scope.bid",
+    "url": "https://scope.bid"
+  },
+  "homepage": "https://scope.bid/connect",
+  "repository": "https://github.com/scope-bid/scope-platform",
+  "license": "Apache-2.0",
+  "keywords": ["legal", "litigation", "law firm", "outside work", "court reporting", "interpreters"],
+  "icon": "./assets/scope-logomark-256.png",
+  "documentationUrl": "https://scope.bid/connect",
+  "supportUrl": "https://scope.bid/trust",
+  "privacyPolicyUrl": "https://scope.bid/privacy"
+}

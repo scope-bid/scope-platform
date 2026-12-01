@@ -175,7 +175,10 @@ def validate_mcp_json(path: Path, violations: list[str]) -> None:
             violations.append(
                 f"{rel}: server '{name}' missing both 'url' and 'command'"
             )
-        if not cfg.get("description"):
+        # A server in the standard Claude Code form (an explicit "type",
+        # as in plugins/scope for the directory) carries no description:
+        # Claude Code's .mcp.json has no such key. The older plugins keep it.
+        if not cfg.get("description") and "type" not in cfg:
             violations.append(
                 f"{rel}: server '{name}' missing 'description'"
             )
